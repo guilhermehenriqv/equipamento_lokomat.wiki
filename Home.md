@@ -1,0 +1,2 @@
+Welcome to the equipamento_lokomat wiki!
+Os pacientes que não conseguem se mover devido a danos ao sistema nervoso devem ficar em pé na esteira com o auxilio do equipamento. A resposta do corpo aos movimentos repetitivos controlados pelo robô é explicada pela equipe médica e de tratamento que supervisiona o paciente. Depois de muitas sessões de treinamento, o movimento reproduzido lembra uma marcha natural e estimula as regiões do cérebro relacionadas ao processo patológico. Portanto, o dispositivo ensina novamente o corpo marchar.
